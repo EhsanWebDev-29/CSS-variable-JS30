@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --spacing: 10px;
+    --blur: 10px;
+    --color: #ffc600;
+}
+
+body {
+    
+    text-align: center;
+    padding: 1rem;
+}
+
+.hl {
+    color: var(--color);
+}
+
+img {
+    padding: var(--spacing);
+    filter: blur(var(--blur));
+    background: var(--color);
+    height: 30vw;
+    max-width: 1000px;
+    margin: auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.controls {
+    margin: 100px 0;
+    
+}
+
+input {
+    width: 100px;
+    cursor: pointer;
+}
